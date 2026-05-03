@@ -1,0 +1,14 @@
+# Firebase App Hosting — GeminiHub (Vite React SPA)
+# Set VITE_FIREBASE_* in Firebase Console → App Hosting → Environment (recommended),
+# or add env entries here with real values. Do not commit secrets.
+
+runConfig:
+  minInstances: 0
+  maxInstances: 10
+  concurrency: 80
+  cpu: 1
+  memoryMiB: 512
+
+scripts:
+  buildCommand: npm ci && npm run build
+  runCommand: npm run start
